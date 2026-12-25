@@ -1,0 +1,4 @@
+class 1 deg [6, 6, 6, 6, 6, 8, 8] arcs 23 aut 12
+class 2 deg [6, 6, 6, 6, 6, 6, 12] arcs 24 aut 24
+class 3 deg [6, 6, 6, 6, 6, 6, 6] arcs 21 aut 21
+UNSAT after 3 classes time 6.353955030441284
